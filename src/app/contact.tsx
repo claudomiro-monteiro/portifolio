@@ -8,7 +8,7 @@ import {
 
 export function Contact() {
 	return (
-		<section className="px-4 py-18 text-center md:px-43">
+		<section className="px-4 py-5 text-center md:px-43">
 			<div className="space-y-2">
 				<h1 className="text-purple text-subtitle">Contato</h1>
 				<h3 className="font-bold text-gray-100 text-title-md">

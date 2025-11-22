@@ -38,7 +38,7 @@ export function App() {
 			<Tags />
 
 			<span>
-				<ChevronsDown className="mb-[86px] size-8 text-gray-300" />
+				<ChevronsDown className="mb-4 size-8 text-gray-300 sm:mb-10 lg:mb-16" />
 			</span>
 
 			<Works />

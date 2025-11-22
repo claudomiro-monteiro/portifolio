@@ -2,7 +2,7 @@ import { MonitorSmartphoneIcon, ServerIcon } from "lucide-react"
 
 export function Services() {
 	return (
-		<section className="px-4 py-18 text-center md:px-10">
+		<section className="px-4 py-5 text-center md:px-10">
 			<h1 className="mb-2 text-red text-subtitle">Meus serviços</h1>
 			<h3 className="font-bold text-gray-100 text-title-md">
 				Como posso ajudar no seu negócio
