@@ -36,7 +36,7 @@ export function EmblaCarousel() {
 	// [--slide-spacing:1rem]
 
 	return (
-		<div className="mx-auto max-w-7xl [--slide-height:304px] [--slide-size-lg:calc(100%/3)] [--slide-size-sm:50%] [--slide-size:100%] [--slide-spacing-lg:2rem] [--slide-spacing-sm:1.6rem] [--slide-spacing:0.5rem]">
+		<div className="mx-auto max-w-7xl [--slide-height:400px] [--slide-size-lg:calc(100%/3)] [--slide-size-sm:50%] [--slide-size:100%] [--slide-spacing-lg:2rem] [--slide-spacing-sm:1.6rem] [--slide-spacing:0.5rem]">
 			{/* Viewport */}
 			<div ref={emblaRef} className="overflow-hidden">
 				{/* Container */}
