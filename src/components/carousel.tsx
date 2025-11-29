@@ -36,22 +36,26 @@ export function EmblaCarousel() {
 	// [--slide-spacing:1rem]
 
 	return (
-		<div className="mx-auto max-w-7xl [--slide-height:400px] [--slide-size-lg:calc(100%/3)] [--slide-size-sm:50%] [--slide-size:100%] [--slide-spacing-lg:2rem] [--slide-spacing-sm:1.6rem] [--slide-spacing:0.5rem]">
+		<div className="mx-auto max-w-[330px] [--slide-height:400px] [--slide-size-lg:calc(100%/3)] [--slide-size-sm:50%] [--slide-size:100%] [--slide-spacing-lg:2rem] [--slide-spacing-sm:1.6rem] [--slide-spacing:0.5rem] md:max-w-7xl">
 			{/* Viewport */}
 			<div ref={emblaRef} className="overflow-hidden">
 				{/* Container */}
 				<div className="backface-hidden ml-[calc(--slide-spacing*-1)] flex touch-pan-y touch-pinch-zoom md:ml-[calc(--slide-spacing-sm*-1)] xl:ml-[calc(--slide-spacing-lg*-1)]">
-					{images.map((image, index) => (
+					{images.map((repo, index) => (
 						<div
 							key={index}
 							className="min-w-0 flex-[0_0_var(--slide-size)] pl-(--slide-spacing) md:flex-[0_0_var(--slide-size-sm)] md:pl-(--slide-spacing-sm) xl:flex-[0_0_var(--slide-size-lg)] xl:pl-(--slide-spacing-lg)"
 						>
 							<div className="flex flex-col gap-5 rounded-md bg-gray-400 p-3 text-start">
-								<img src={image.img} alt="" className="rounded-md" />
+								<img
+									src={repo.img}
+									alt=""
+									className="rounded-md object-contain"
+								/>
 							</div>
 							<span className="mt-5 flex flex-col text-start text-gray-100">
-								<span className="font-semibold text-base">tesa</span>
-								<span className="break-all text-sm">{image.text}</span>
+								<span className="font-semibold text-base">{repo.title}</span>
+								<span className="text-sm">{repo.text}</span>
 							</span>
 						</div>
 					))}
