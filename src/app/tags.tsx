@@ -24,7 +24,9 @@ export function Tags() {
 						className="flex items-center justify-center gap-2 rounded-full bg-gray-400 px-4 py-2"
 					>
 						<img src={tag.image} alt={tag.title} className="size-6" />
-						<span className="text-gray-100">{tag.title}</span>
+						<span className="font-maven text-base text-gray-100">
+							{tag.title}
+						</span>
 					</div>
 				)
 			})}

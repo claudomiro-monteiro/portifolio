@@ -1,10 +1,14 @@
+// import AutoHeight from "embla-carousel-auto-height"
 import useEmblaCarousel from "embla-carousel-react"
 import { ChevronLeftCircle, ChevronRightCircle, Circle } from "lucide-react"
 import { useCallback, useEffect, useState } from "react"
 import { images } from "./carousel-images"
 
 export function EmblaCarousel() {
-	const [emblaRef, emblaApi] = useEmblaCarousel({ loop: false, align: "start" })
+	const [emblaRef, emblaApi] = useEmblaCarousel(
+		{ loop: false, align: "start" }
+		// [AutoHeight()]
+	)
 	const [selectedIndex, setSelectedIndex] = useState(0)
 	const [scrollSnaps, setScrollSnaps] = useState<number[]>([])
 
@@ -47,15 +51,13 @@ export function EmblaCarousel() {
 							className="min-w-0 flex-[0_0_var(--slide-size)] pl-(--slide-spacing) md:flex-[0_0_var(--slide-size-sm)] md:pl-(--slide-spacing-sm) xl:flex-[0_0_var(--slide-size-lg)] xl:pl-(--slide-spacing-lg)"
 						>
 							<div className="flex flex-col gap-5 rounded-md bg-gray-400 p-3 text-start">
-								<img
-									src={repo.img}
-									alt=""
-									className="rounded-md object-contain"
-								/>
+								<img src={repo.img} alt="" className="rounded-md" />
 							</div>
 							<span className="mt-5 flex flex-col text-start text-gray-100">
-								<span className="font-semibold text-base">{repo.title}</span>
-								<span className="text-sm">{repo.text}</span>
+								<span className="font-asap font-semibold text-subtitle">
+									{repo.title}
+								</span>
+								<span className="text-md">{repo.text}</span>
 							</span>
 						</div>
 					))}

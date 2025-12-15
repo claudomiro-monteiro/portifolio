@@ -20,15 +20,15 @@ export function App() {
 				</div>
 			</div>
 
-			<div className="flex w-full flex-col gap-5 px-4 text-center text-base text-gray-100 md:px-45">
+			<div className="flex w-full flex-col gap-5 px-4 text-center text-gray-100 text-subtitle md:px-45">
 				<p className="text-title-md">
 					Hello world! Meu nome é{" "}
 					<span className="text-red">Claudomiro Monteiro</span> e sou{" "}
 				</p>
-				<span className="font-bold text-5xl md:text-title-lg">
+				<span className="font-asap font-bold text-5xl md:text-title-lg">
 					Desenvolvedor Fullstack
 				</span>
-				<p className="text-sm">
+				<p className="">
 					Desenvolvo aplicações responsivas e fáceis de usar, construidos com as
 					melhores práticas. Minha área de especialização é Fullstack,
 					utilizando as melhores ferramentas disponiveis no mercado atualmente,

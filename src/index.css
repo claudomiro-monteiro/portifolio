@@ -1,6 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=Inconsolata:wght@200..900&family=Maven+Pro:wght@400..900&display=swap');
 @import "tailwindcss";
 
 @theme {
+  --font-sans: "Inconsolata", sans-serif;
+  --font-maven: "Maven Pro", sans-serif;
+  --font-asap: "Asap", sans-serif;
+
   --color-*: initial;
 
   --color-red: #E3646E;
